@@ -162,8 +162,16 @@
       "vulnerabilities": 32,
       "new_cves_detected": 0,
       "summary": "As DepSentry Supply-Chain Security Architect, here is the assessment:\n\n*   **Critical CVEs:** You have 32 cumulative vulnerabilities across five core dependencies. These include high-impact issues aff"
+    },
+    {
+      "timestamp_utc": "2026-11-29T11:27:01.281531+00:00",
+      "target": "Custom Manifest",
+      "overall_risk": 78.2,
+      "vulnerabilities": 32,
+      "new_cves_detected": 0,
+      "summary": "As DepSentry Architect, here is your supply-chain security summary:\n\n*   **Critical CVE Exposure:** Multiple packages (`requests`, `urllib3`, `pillow`, `flask`, `streamlit`) are running outdated versi"
     }
   ],
-  "total_audits": 16,
-  "last_audit_utc": "2026-11-28T11:18:53.142226+00:00"
+  "total_audits": 17,
+  "last_audit_utc": "2026-11-29T11:27:01.281531+00:00"
 }

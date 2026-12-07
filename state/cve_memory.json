@@ -218,8 +218,16 @@
       "vulnerabilities": 32,
       "new_cves_detected": 0,
       "summary": "As your Supply-Chain Security Architect, here is the audit summary:\n\n*   **Critical CVEs:** All five dependencies (`requests`, `urllib3`, `pillow`, `flask`, `streamlit`) are flagged as CRITICAL, each "
+    },
+    {
+      "timestamp_utc": "2026-12-07T12:39:24.342934+00:00",
+      "target": "Custom Manifest",
+      "overall_risk": 78.2,
+      "vulnerabilities": 32,
+      "new_cves_detected": 0,
+      "summary": "* **Critical CVEs:** 32 total vulnerabilities across 5 critical packages (`requests`, `urllib3`, `pillow`, `flask`, `streamlit`), including proxy-auth leaks and arbitrary file execution risks.\n* **Upg"
     }
   ],
-  "total_audits": 23,
-  "last_audit_utc": "2026-12-06T11:20:49.241883+00:00"
+  "total_audits": 24,
+  "last_audit_utc": "2026-12-07T12:39:24.342934+00:00"
 }

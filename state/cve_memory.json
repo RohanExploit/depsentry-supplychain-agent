@@ -234,8 +234,16 @@
       "vulnerabilities": 32,
       "new_cves_detected": 0,
       "summary": "* **Critical CVEs:** 32 combined vulnerabilities across `requests`, `urllib3`, `pillow`, `flask`, and `streamlit` expose the supply chain to remote code execution and denial-of-service vectors.\n* **Up"
+    },
+    {
+      "timestamp_utc": "2026-12-09T15:54:25.011464+00:00",
+      "target": "Custom Manifest",
+      "overall_risk": 78.2,
+      "vulnerabilities": 32,
+      "new_cves_detected": 0,
+      "summary": "Here is your supply-chain security summary:\n\n*   **Critical Vulnerabilities:** All identified packages\u2014`requests`, `urllib3`, `pillow`, `flask`, and `streamlit`\u2014are critically vulnerable, exposing the"
     }
   ],
-  "total_audits": 25,
-  "last_audit_utc": "2026-12-08T13:57:42.415842+00:00"
+  "total_audits": 26,
+  "last_audit_utc": "2026-12-09T15:54:25.011464+00:00"
 }

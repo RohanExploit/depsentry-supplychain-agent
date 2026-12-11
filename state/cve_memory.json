@@ -250,8 +250,16 @@
       "vulnerabilities": 32,
       "new_cves_detected": 0,
       "summary": "* **Critical CVEs:** 32 vulnerabilities span the audited stack (`requests`, `urllib3`, `pillow`, `flask`, `streamlit`), introducing severe risks including remote code execution, denial of service, and"
+    },
+    {
+      "timestamp_utc": "2026-12-11T18:58:42.340005+00:00",
+      "target": "Custom Manifest",
+      "overall_risk": 78.2,
+      "vulnerabilities": 32,
+      "new_cves_detected": 0,
+      "summary": "As DepSentry Supply-Chain Security Architect, here is your audit summary:\n\n*   **Critical CVE Exposure:** Multiple packages (`requests`, `urllib3`, `pillow`, `flask`, `streamlit`) exhibit 32 cumulativ"
     }
   ],
-  "total_audits": 27,
-  "last_audit_utc": "2026-12-10T17:42:40.242424+00:00"
+  "total_audits": 28,
+  "last_audit_utc": "2026-12-11T18:58:42.340005+00:00"
 }

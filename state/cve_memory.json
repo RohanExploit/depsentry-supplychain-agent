@@ -36,14 +36,6 @@
   ],
   "audit_history": [
     {
-      "timestamp_utc": "2026-11-15T16:54:16.449910+00:00",
-      "target": "Custom Manifest",
-      "overall_risk": 78.2,
-      "vulnerabilities": 32,
-      "new_cves_detected": 0,
-      "summary": "- **Critical CVEs:** Overall risk is 78.2/100; all five packages are CRITICAL (82.0 risk; 32 CVEs total), including advisories GHSA-9wx4-h78v-vm56 (`requests`), GHSA-34jh-p97f-mpxf (`urllib3`), GHSA-2"
-    },
-    {
       "timestamp_utc": "2026-11-16T10:35:54.838130+00:00",
       "target": "Custom Manifest",
       "overall_risk": 78.2,
@@ -274,8 +266,16 @@
       "vulnerabilities": 32,
       "new_cves_detected": 0,
       "summary": "As DepSentry Security Architect, here is your audit summary:\n\n*   **Critical CVE Exposure:** All identified packages (`requests`, `urllib3`, `pillow`, `flask`, `streamlit`) are flagged as CRITICAL due"
+    },
+    {
+      "timestamp_utc": "2026-12-17T09:13:27.827304+00:00",
+      "target": "Custom Manifest",
+      "overall_risk": 78.2,
+      "vulnerabilities": 32,
+      "new_cves_detected": 0,
+      "summary": "As DepSentry Security Architect, here is your audit summary:\n\n*   **Critical CVE Exposure:** All identified packages (`requests`, `urllib3`, `pillow`, `flask`, `streamlit`) are flagged as CRITICAL due"
     }
   ],
-  "total_audits": 32,
-  "last_audit_utc": "2026-12-15T22:35:53.337035+00:00"
+  "total_audits": 33,
+  "last_audit_utc": "2026-12-17T09:13:27.827304+00:00"
 }

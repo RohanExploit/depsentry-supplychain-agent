@@ -36,14 +36,6 @@
   ],
   "audit_history": [
     {
-      "timestamp_utc": "2026-11-24T13:17:04.608820+00:00",
-      "target": "Custom Manifest",
-      "overall_risk": 78.2,
-      "vulnerabilities": 32,
-      "new_cves_detected": 0,
-      "summary": "* **Critical CVEs:** All 5 direct dependencies (`requests`, `urllib3`, `pillow`, `flask`, `streamlit`) are classified as CRITICAL, amassing 32 combined vulnerabilities including GHSA-9hjg-9r4m-mvj7 an"
-    },
-    {
       "timestamp_utc": "2026-11-25T12:03:07.629553+00:00",
       "target": "Custom Manifest",
       "overall_risk": 78.2,
@@ -274,8 +266,16 @@
       "vulnerabilities": 32,
       "new_cves_detected": 0,
       "summary": "As DepSentry Security Architect, here is your audit summary:\n\n*   **Critical CVE Exposure:** All identified packages carry multiple high-severity vulnerabilities, including memory corruption, potentia"
+    },
+    {
+      "timestamp_utc": "2026-12-26T09:23:06.085757+00:00",
+      "target": "Custom Manifest",
+      "overall_risk": 78.2,
+      "vulnerabilities": 32,
+      "new_cves_detected": 0,
+      "summary": "As DepSentry Security Architect, here is your audit summary:\n\n*   **Critical CVE Exposure:** All identified packages contain multiple vulnerabilities, including high-risk advisories like GHSA-9hjg-9r4"
     }
   ],
-  "total_audits": 41,
-  "last_audit_utc": "2026-12-25T09:50:50.785637+00:00"
+  "total_audits": 42,
+  "last_audit_utc": "2026-12-26T09:23:06.085757+00:00"
 }

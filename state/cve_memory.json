@@ -36,14 +36,6 @@
   ],
   "audit_history": [
     {
-      "timestamp_utc": "2026-11-27T11:44:05.651998+00:00",
-      "target": "Custom Manifest",
-      "overall_risk": 78.2,
-      "vulnerabilities": 32,
-      "new_cves_detected": 0,
-      "summary": "As DepSentry Supply-Chain Security Architect, here is your audit summary:\n\n*   **Critical CVEs:** The environment contains 32 cumulative vulnerabilities across five core dependencies. These include hi"
-    },
-    {
       "timestamp_utc": "2026-11-28T11:18:53.142226+00:00",
       "target": "Custom Manifest",
       "overall_risk": 78.2,
@@ -274,8 +266,16 @@
       "vulnerabilities": 32,
       "new_cves_detected": 0,
       "summary": "As DepSentry Security Architect, here is your supply-chain risk assessment:\n\n*   **Critical Vulnerabilities:** Your stack contains 32 tracked vulnerabilities across five core dependencies. These inclu"
+    },
+    {
+      "timestamp_utc": "2026-12-29T10:23:49.486108+00:00",
+      "target": "Custom Manifest",
+      "overall_risk": 78.2,
+      "vulnerabilities": 32,
+      "new_cves_detected": 0,
+      "summary": "As your Supply-Chain Security Architect, here is the assessment:\n\n*   **Critical CVEs:** The environment is severely exposed with 32 total vulnerabilities across five core dependencies. These include "
     }
   ],
-  "total_audits": 44,
-  "last_audit_utc": "2026-12-28T10:48:26.405986+00:00"
+  "total_audits": 45,
+  "last_audit_utc": "2026-12-29T10:23:49.486108+00:00"
 }

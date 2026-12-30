@@ -36,14 +36,6 @@
   ],
   "audit_history": [
     {
-      "timestamp_utc": "2026-11-28T11:18:53.142226+00:00",
-      "target": "Custom Manifest",
-      "overall_risk": 78.2,
-      "vulnerabilities": 32,
-      "new_cves_detected": 0,
-      "summary": "As DepSentry Supply-Chain Security Architect, here is the assessment:\n\n*   **Critical CVEs:** You have 32 cumulative vulnerabilities across five core dependencies. These include high-impact issues aff"
-    },
-    {
       "timestamp_utc": "2026-11-29T11:27:01.281531+00:00",
       "target": "Custom Manifest",
       "overall_risk": 78.2,
@@ -274,8 +266,16 @@
       "vulnerabilities": 32,
       "new_cves_detected": 0,
       "summary": "As your Supply-Chain Security Architect, here is the assessment:\n\n*   **Critical CVEs:** The environment is severely exposed with 32 total vulnerabilities across five core dependencies. These include "
+    },
+    {
+      "timestamp_utc": "2026-12-30T10:15:11.412370+00:00",
+      "target": "Custom Manifest",
+      "overall_risk": 78.2,
+      "vulnerabilities": 32,
+      "new_cves_detected": 0,
+      "summary": "As DepSentry Security Architect, here is your audit summary:\n\n*   **Critical CVE Exposure:** All identified packages (`requests`, `urllib3`, `pillow`, `flask`, `streamlit`) are flagged as CRITICAL due"
     }
   ],
-  "total_audits": 45,
-  "last_audit_utc": "2026-12-29T10:23:49.486108+00:00"
+  "total_audits": 46,
+  "last_audit_utc": "2026-12-30T10:15:11.412370+00:00"
 }

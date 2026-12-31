@@ -36,14 +36,6 @@
   ],
   "audit_history": [
     {
-      "timestamp_utc": "2026-11-29T11:27:01.281531+00:00",
-      "target": "Custom Manifest",
-      "overall_risk": 78.2,
-      "vulnerabilities": 32,
-      "new_cves_detected": 0,
-      "summary": "As DepSentry Architect, here is your supply-chain security summary:\n\n*   **Critical CVE Exposure:** Multiple packages (`requests`, `urllib3`, `pillow`, `flask`, `streamlit`) are running outdated versi"
-    },
-    {
       "timestamp_utc": "2026-11-30T12:53:57.013479+00:00",
       "target": "Custom Manifest",
       "overall_risk": 78.2,
@@ -274,8 +266,16 @@
       "vulnerabilities": 32,
       "new_cves_detected": 0,
       "summary": "As DepSentry Security Architect, here is your audit summary:\n\n*   **Critical CVE Exposure:** All identified packages (`requests`, `urllib3`, `pillow`, `flask`, `streamlit`) are flagged as CRITICAL due"
+    },
+    {
+      "timestamp_utc": "2026-12-31T10:08:08.626374+00:00",
+      "target": "Custom Manifest",
+      "overall_risk": 78.2,
+      "vulnerabilities": 32,
+      "new_cves_detected": 0,
+      "summary": "Here is the DepSentry supply-chain risk assessment:\n\n*   **Critical CVEs:** The audit identifies 32 total vulnerabilities across five core dependencies. High-impact advisories include GHSA-9hjg-9r4m-m"
     }
   ],
-  "total_audits": 46,
-  "last_audit_utc": "2026-12-30T10:15:11.412370+00:00"
+  "total_audits": 47,
+  "last_audit_utc": "2026-12-31T10:08:08.626374+00:00"
 }

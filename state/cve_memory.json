@@ -36,14 +36,6 @@
   ],
   "audit_history": [
     {
-      "timestamp_utc": "2026-12-01T20:22:24.857321+00:00",
-      "target": "Custom Manifest",
-      "overall_risk": 78.2,
-      "vulnerabilities": 32,
-      "new_cves_detected": 0,
-      "summary": "As DepSentry Architect, here is your supply-chain risk assessment:\n\n*   **Critical Vulnerabilities:** Your stack faces 32 combined CVEs across `requests`, `urllib3`, `pillow`, `flask`, and `streamlit`"
-    },
-    {
       "timestamp_utc": "2026-12-03T01:33:23.880217+00:00",
       "target": "Custom Manifest",
       "overall_risk": 78.2,
@@ -274,8 +266,16 @@
       "vulnerabilities": 32,
       "new_cves_detected": 0,
       "summary": "As DepSentry Supply-Chain Architect, here is your audit summary:\n\n*   **Critical CVEs:** You have 32 cumulative vulnerabilities across five core dependencies. These include high-impact issues such as "
+    },
+    {
+      "timestamp_utc": "2027-01-02T09:52:02.966376+00:00",
+      "target": "Custom Manifest",
+      "overall_risk": 78.2,
+      "vulnerabilities": 32,
+      "new_cves_detected": 0,
+      "summary": "As your Supply-Chain Security Architect, here is the audit summary:\n\n*   **Critical CVEs:** The environment contains 32 vulnerabilities across five core dependencies. These include critical issues inv"
     }
   ],
-  "total_audits": 48,
-  "last_audit_utc": "2027-01-01T10:38:41.716473+00:00"
+  "total_audits": 49,
+  "last_audit_utc": "2027-01-02T09:52:02.966376+00:00"
 }
